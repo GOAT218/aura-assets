@@ -1,3 +1,3 @@
-﻿# Aura assets mirror
+﻿# aura-assets
 
-Game modules and Obsidian UI used by local \Aura.lua\ (mirrored from upstream; not affiliated).
+Self-hosted Aura game modules, Obsidian UI, and `Aura.lua` for GOAT218.
